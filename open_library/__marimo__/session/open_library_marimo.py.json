@@ -5,20 +5,7 @@
   },
   "cells": [
     {
-      "id": "Hbol",
-      "code_hash": null,
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "SNLI",
+      "id": "MJUe",
       "code_hash": "a8940666a15154c107838fca1f502127",
       "outputs": [
         {
@@ -31,7 +18,7 @@
       "console": []
     },
     {
-      "id": "ctxe",
+      "id": "vblA",
       "code_hash": "56fbe66db38af9186c88c0d0e9314ffb",
       "outputs": [
         {
@@ -44,7 +31,7 @@
       "console": []
     },
     {
-      "id": "MDVb",
+      "id": "bkHC",
       "code_hash": "3c1bd5728b9c479462ad6d243c5bbaeb",
       "outputs": [
         {
@@ -54,12 +41,6 @@
           }
         }
       ],
-      "console": []
-    },
-    {
-      "id": "SqSK",
-      "code_hash": null,
-      "outputs": [],
       "console": []
     }
   ]
