@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# To ignore sensitive information
+.dlt
+# To ignore DuckDB database
+open_library_pipeline.duckdb
