@@ -5,5 +5,10 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "altair>=6.0.0",
     "dlt[workspace]>=1.22.1",
+    "duckdb>=1.4.4",
+    "marimo>=0.20.2",
+    "numpy>=2.4.2",
+    "pandas>=3.0.1",
 ]
