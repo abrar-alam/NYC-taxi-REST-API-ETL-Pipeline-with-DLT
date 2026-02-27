@@ -4,11 +4,6 @@ import dlt
 from dlt.sources.rest_api import rest_api_resources
 from dlt.sources.rest_api.typing import RESTAPIConfig
 
-# The API never returns an empty page (it always returns 1000 records even at high offsets),
-# so we must cap pagination with maximum_offset to avoid running forever.
-# 999_000 + 1000 = 1_000_000 → pipeline stops after 1 million records. Increase if needed.
-MAXIMUM_OFFSET = 999_000
-
 
 @dlt.source
 def taxi_pipeline_rest_api_source():
@@ -29,14 +24,11 @@ def taxi_pipeline_rest_api_source():
                         "limit": 1000,
                     },
                     "paginator": {
-                        "type": "offset",
-                        "offset": 0,
-                        "limit": 1000,
-                        "offset_param": "offset",
-                        "limit_param": "limit",
+                        "type": "page_number",
+                        "base_page": 1,
+                        "page_param": "page",
                         "total_path": None,
                         "stop_after_empty_page": True,
-                        "maximum_offset": MAXIMUM_OFFSET,
                     },
                 },
             },
