@@ -20,9 +20,6 @@ def taxi_pipeline_rest_api_source():
                     "path": "data_engineering_zoomcamp_api",
                     "method": "GET",
                     "data_selector": "$",
-                    "params": {
-                        "limit": 1000,
-                    },
                     "paginator": {
                         "type": "page_number",
                         "base_page": 1,
