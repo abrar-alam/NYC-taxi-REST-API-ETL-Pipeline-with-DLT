@@ -2,6 +2,9 @@ import json
 import urllib.request
 from datetime import datetime
 
+"""This script checks the date range of the API data.
+This is not used in the pipeline, but it is a useful tool to check the date range of the API data."""
+
 BASE_URL = "https://us-central1-dlthub-analytics.cloudfunctions.net/data_engineering_zoomcamp_api"
 PAGES = range(1, 11)  # pages 1–10
 PAGE_SIZE = 1000      # 1000 records per page
