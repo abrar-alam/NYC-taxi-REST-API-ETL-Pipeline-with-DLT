@@ -13,3 +13,5 @@ wheels/
 .dlt
 # To ignore DuckDB database
 open_library_pipeline.duckdb
+
+__marimo__
